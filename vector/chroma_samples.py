@@ -57,4 +57,9 @@ collection.delete(ids=["1"])
 pprint(collection.get())
 print("=================")
 
-
+"""
+RAG / chat with your docs: retrieve relevant chunks and feed them to an LLM.
+Clustering and topic discovery: group large piles of text without labels.
+LLM memory: store past conversations or facts so an agent can recall them.
+Few-shot example selection: pick the most relevant examples to put in a prompt.
+"""
