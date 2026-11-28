@@ -39,3 +39,5 @@ dbt-mysql~=1.7.0
 pymongo~=4.12.0
 openai~=1.78.1
 langchain~=0.3.25
+chromadb~=1.0.12
+sentence-transformers~=4.1.0
