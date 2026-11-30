@@ -1,7 +1,5 @@
 """Minimal recommendations with Chroma: "similar items" from item embeddings."""
 
-from pprint import pprint
-
 import chromadb
 import numpy as np
 
